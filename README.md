@@ -1,44 +1,78 @@
+<div align="center">
+
+<img src="docs/icon.png" width="112" alt="Task Flow">
+
 # Task Flow
 
-**Tasks, clients and money in one private desktop app** for Windows and macOS.
+**Tasks, team, clients and money in one private desktop app for Windows and macOS**
 
-Task Flow keeps tasks, projects, clients, contacts, expenses, budget and reports in one window. All data stays on your own computer, or on your own server if you want to use it on several computers: no account, no third-party cloud.
+<a href="https://github.com/ucamcenter/task-flow-releases/releases/latest"><img src="https://img.shields.io/github/v/release/ucamcenter/task-flow-releases?style=for-the-badge&color=0071E3&label=version" alt="version"></a> <a href="https://github.com/ucamcenter/task-flow-releases/releases"><img src="https://img.shields.io/github/downloads/ucamcenter/task-flow-releases/total?style=for-the-badge&color=34C759&label=downloads" alt="downloads"></a> <img src="https://hits.sh/github.com/ucamcenter/task-flow-releases.svg?style=for-the-badge&label=views&color=AF52DE" alt="views"> <a href="https://github.com/ucamcenter/task-flow-releases/stargazers"><img src="https://img.shields.io/github/stars/ucamcenter/task-flow-releases?style=for-the-badge&color=FF9500&label=stars" alt="stars"></a> <img src="https://img.shields.io/github/release-date/ucamcenter/task-flow-releases?style=for-the-badge&color=555&label=released" alt="released"> <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows-555?style=for-the-badge" alt="macOS · Windows">
 
-- **Languages:** English · Español · Română · Русский · Українська
-- **Currencies:** USD, EUR, GBP, CHF, CAD, PLN, CZK, HUF, RON, MDL, SEK, NOK, DKK, UAH, RUB — any of them as the main or second currency, with daily exchange rates for any pair
-- **Themes:** light and dark, five accent colours
-- **Telegram:** today's tasks, weekly and monthly reports, sent from your computer or your own server
-- **Your own server (optional):** encrypted sync between computers, Mac and Windows in any mix
+**English** · [Română](README.ro.md) · [Español](README.es.md) · [Русский](README.ru.md)
 
-## Download
+<a href="https://github.com/ucamcenter/task-flow-releases/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
+<a href="https://github.com/ucamcenter/task-flow-releases/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
 
-Get the latest version on the **[Releases](../../releases/latest)** page:
+🌐 [ucam-center.com](https://ucam-center.com/) · 🧰 [More programs](https://ucam-center.com/programs/)
+
+<img src="docs/screenshots/home.png" alt="Task Flow" width="100%">
+
+</div>
+
+## ✨ What's new in 2.1
+
+- **Team** — cards for the people you give tasks to and for projects, with progress, payments and a Telegram chat per project.
+- **Tasks reach people in Telegram** — a new task goes privately to the assignee, to the project chat, or both; finished tasks can be announced in the chat.
+- **Personal morning lists** — every person gets their own tasks for today, without amounts.
+- **Quick search** — Cmd/Ctrl+K finds tasks, companies, contacts, people and projects.
+- **Company and contact cards** — logo, phone, email, website, Telegram, rating; representatives become contacts automatically.
+
+## 🚀 Features
+
+- ✅ **Tasks** with projects, companies, priorities, deadlines, assignees, checklists and payments
+- 👥 **Team and projects** with people cards, roles, Telegram and project chats
+- 🏢 **Companies and contacts** with revenue ranking and unpaid tasks
+- 💰 **Expenses, budget and reports** — monthly, yearly or any period, TXT or straight to Telegram
+- 💱 **15 currencies** with daily exchange rates for any pair
+- 🤖 **Telegram bot** — daily tasks, weekly and monthly reports, several chats, private messages
+- 🔒 **Private** — data stays on your computer or on your own encrypted server; no account, no third-party cloud
+- 🌍 **5 languages** — English, Español, Română, Русский, Українська · light and dark themes
+
+## 🖼 Screenshots
+
+<table>
+<tr><td align="center"><img src="docs/screenshots/tasks.png" alt="Tasks"><br><sub>Tasks</sub></td><td align="center"><img src="docs/screenshots/team.png" alt="Team"><br><sub>Team</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/projects.png" alt="Projects"><br><sub>Projects</sub></td><td align="center"><img src="docs/screenshots/companies.png" alt="Companies"><br><sub>Companies</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/search.png" alt="Quick search"><br><sub>Quick search</sub></td><td align="center"><img src="docs/screenshots/telegram.png" alt="Telegram"><br><sub>Telegram</sub></td></tr>
+<tr><td align="center" colspan="2"><img src="docs/screenshots/team-dark.png" alt="Dark theme" width="60%"><br><sub>Dark theme</sub></td></tr>
+</table>
+
+## ⬇️ Download
 
 | System | File |
 |---|---|
-| macOS (Apple Silicon & Intel) | `TaskFlow-<version>-mac.dmg` |
-| Windows 10/11 (64-bit) | `TaskFlow-<version>-windows-setup.exe` |
+| macOS (Apple Silicon & Intel) | [`TaskFlow-<version>-mac.dmg`](https://github.com/ucamcenter/task-flow-releases/releases/latest) |
+| Windows 10/11 (64-bit) | [`TaskFlow-<version>-windows-setup.exe`](https://github.com/ucamcenter/task-flow-releases/releases/latest) |
 
 ### First launch
 
-The installers are not yet signed with paid Apple/Microsoft certificates, so the system asks once for permission:
+The installers are not signed with paid certificates yet, so the system asks once:
 
-- **macOS:** open the app, click "Done", then go to System Settings → Privacy & Security → **Open Anyway**.
-  Or run in Terminal: `xattr -dr com.apple.quarantine "/Applications/Task Flow.app"`
-- **Windows:** in the "Windows protected your PC" window click **More info → Run anyway**.
+- **macOS:** open the app, click "Done", then System Settings → Privacy & Security → **Open Anyway**. Or in Terminal:
+  ```bash
+  xattr -dr com.apple.quarantine "/Applications/Task Flow.app"
+  ```
+- **Windows:** in "Windows protected your PC" click **More info → Run anyway**.
 
-### Updates
+### Updates and guide
 
-Settings → Info → About shows whether a new version is available and installs it with one click. Your data is kept.
+Settings → Info shows when a new version is out and updates in one click; your data is kept. A step-by-step user guide in five languages is built in (Settings → Info → "User guide"). Using your own server? Update its `server.js` to version 3 for several chats and private messages.
 
-### User guide
+## 📬 Contacts
 
-A step-by-step guide in English, Spanish, Romanian, Russian and Ukrainian is built into the app: Settings → Info → "User guide".
+- 🌐 [ucam-center.com](https://ucam-center.com/) · [More programs](https://ucam-center.com/programs/)
+- ✉️ [support@ucam-center.com](mailto:support@ucam-center.com)
+- 🐙 [github.com/ucamcenter](https://github.com/ucamcenter)
+- 🎨 [behance.net/ucamcenter](https://www.behance.net/ucamcenter)
 
-### Contacts
-
-- Email: [ucamcenter@gmail.com](mailto:ucamcenter@gmail.com)
-- GitHub: [github.com/ucamcenter](https://github.com/ucamcenter)
-- Behance: [behance.net/ucamcenter](https://www.behance.net/ucamcenter)
-
-Powered by UCAM CENTER.
+<div align="center"><sub>Powered by <a href="https://ucam-center.com/"><b>UCAM CENTER</b></a></sub></div>
