@@ -19,7 +19,13 @@
 
 </div>
 
-## ✨ Ce este nou în 2.1
+## ✨ Ce este nou în 2.2
+
+- **Remediere pentru macOS** — aplicația descărcată de aici se deschide din nou (2.1.0 putea fi raportată ca „deteriorată”).
+- **Fila Informații mai curată** — Despre aplicație și ghidul unul lângă altul, contactele dedesubt, în culoarea ta de accent.
+- **„Powered by UCAM CENTER”** din josul paginii deschide acum [ucam-center.com/ro/programs](https://ucam-center.com/ro/programs/).
+
+### Tot din 2.1
 
 - **Echipă** — carduri pentru persoanele cărora le dai sarcini și pentru proiecte, cu progres, plăți și un chat Telegram pentru fiecare proiect.
 - **Sarcinile ajung la oameni în Telegram** — o sarcină nouă merge în privat responsabilului, în chatul proiectului sau în ambele; sarcinile terminate pot fi anunțate în chat.
@@ -73,6 +79,5 @@ Setări → Info arată când apare o versiune nouă și o instalează dintr-un 
 - 🌐 [ucam-center.com](https://ucam-center.com/ro/) · [Alte programe](https://ucam-center.com/ro/programs/)
 - ✉️ [support@ucam-center.com](mailto:support@ucam-center.com)
 - 🐙 [github.com/ucamcenter](https://github.com/ucamcenter)
-- 🎨 [behance.net/ucamcenter](https://www.behance.net/ucamcenter)
 
 <div align="center"><sub>Powered by <a href="https://ucam-center.com/ro/"><b>UCAM CENTER</b></a></sub></div>

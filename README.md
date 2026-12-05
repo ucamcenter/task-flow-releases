@@ -19,7 +19,13 @@
 
 </div>
 
-## ✨ What's new in 2.1
+## ✨ What's new in 2.2
+
+- **macOS fix** — the app downloaded from this page opens again (2.1.0 could be reported as "damaged").
+- **A cleaner Info tab** — About and the user guide side by side, contacts below in your accent colour.
+- **"Powered by UCAM CENTER"** at the bottom now opens [ucam-center.com/programs](https://ucam-center.com/programs/).
+
+### Also in 2.1
 
 - **Team** — cards for the people you give tasks to and for projects, with progress, payments and a Telegram chat per project.
 - **Tasks reach people in Telegram** — a new task goes privately to the assignee, to the project chat, or both; finished tasks can be announced in the chat.
@@ -73,6 +79,5 @@ Settings → Info shows when a new version is out and updates in one click; your
 - 🌐 [ucam-center.com](https://ucam-center.com/) · [More programs](https://ucam-center.com/programs/)
 - ✉️ [support@ucam-center.com](mailto:support@ucam-center.com)
 - 🐙 [github.com/ucamcenter](https://github.com/ucamcenter)
-- 🎨 [behance.net/ucamcenter](https://www.behance.net/ucamcenter)
 
 <div align="center"><sub>Powered by <a href="https://ucam-center.com/"><b>UCAM CENTER</b></a></sub></div>

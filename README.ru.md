@@ -19,7 +19,13 @@
 
 </div>
 
-## ✨ Что нового в 2.1
+## ✨ Что нового в 2.2
+
+- **Исправление для macOS** — скачанное отсюда приложение снова открывается (2.1.0 могла определяться как «повреждённая»).
+- **Аккуратная вкладка «Информация»** — «О программе» и руководство рядом, контакты ниже, в цвете вашей темы.
+- **«Powered by UCAM CENTER»** внизу теперь открывает [ucam-center.com/ru/programs](https://ucam-center.com/ru/programs/).
+
+### Также из 2.1
 
 - **Команда** — карточки сотрудников, которым вы ставите задачи, и проектов: прогресс, оплаты и свой Telegram-чат у каждого проекта.
 - **Задачи приходят людям в Telegram** — новая задача уходит лично исполнителю, в чат проекта или туда и туда; о выполненных задачах можно сообщать в чат.
@@ -73,6 +79,5 @@
 - 🌐 [ucam-center.com](https://ucam-center.com/ru/) · [Другие программы](https://ucam-center.com/ru/programs/)
 - ✉️ [support@ucam-center.com](mailto:support@ucam-center.com)
 - 🐙 [github.com/ucamcenter](https://github.com/ucamcenter)
-- 🎨 [behance.net/ucamcenter](https://www.behance.net/ucamcenter)
 
 <div align="center"><sub>Powered by <a href="https://ucam-center.com/ru/"><b>UCAM CENTER</b></a></sub></div>
